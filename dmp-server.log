@@ -1,0 +1,18 @@
+=======================================================
+ Dealer Management Portal (DMP) v2.0 - ONLINE
+ Local URL  : http://localhost:4123
+ Mobile/LAN : http://10.88.34.188:4123
+ Database   : MySQL (dmp_portal @ 127.0.0.1:3306)
+ Auth       : scrypt + HttpOnly SameSite=Strict + CSRF
+ AI Engine  : Active (local UEBA + payload ML)
+ Audit Log  : SHA-256 Hash-Chained (Tamper-Evident)
+=======================================================
+=======================================================
+ Dealer Management Portal (DMP) v2.0 - ONLINE
+ Local URL  : http://localhost:4123
+ Mobile/LAN : http://10.88.34.188:4123
+ Database   : MySQL (dmp_portal @ 127.0.0.1:3306)
+ Auth       : scrypt + HttpOnly SameSite=Strict + CSRF
+ AI Engine  : Active (local UEBA + payload ML)
+ Audit Log  : SHA-256 Hash-Chained (Tamper-Evident)
+=======================================================

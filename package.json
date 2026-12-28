@@ -1,0 +1,20 @@
+{
+  "name": "dealer-management-portal-dmp",
+  "version": "2.0.0",
+  "description": "Dealer Management Portal (DMP) with MySQL Database, Hardened Auth, and AI Security Engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check-db": "node -e \"require('dotenv').config(); require('./lib/db').initDatabase().then(()=>{console.log('MySQL OK'); process.exit(0)}).catch(e=>{console.error('MySQL Error:', e.message); process.exit(1)})\"",
+    "reset-admin": "node scripts/reset-admin.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

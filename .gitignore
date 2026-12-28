@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+tools/
+run-hidden.vbs
+.DS_Store
+Thumbs.db
